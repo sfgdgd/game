@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rock Paper Scissors Ultimate</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <h1>✊ Rock Paper Scissors ✋</h1>
+
+  <button id="theme-toggle">🌙 Toggle Theme</button>
+
+  <!-- choices -->
+  <div class="choices">
+    <div class="choice" id="rock"><img src="rock .png"></div>
+    <div class="choice" id="paper"><img src="paper.png"></div>
+    <div class="choice" id="scissor"><img src="scissor.png"></div>
+  </div>
+
+  <!-- computer choice -->
+  <div class="computer-choice">
+    <p>Computer chose:</p>
+    <img id="comp-img" src="rock.png">
+  </div>
+
+  <!-- score -->
+  <div class="score-board">
+    <div><p id="user-score">0</p>You</div>
+    <div><p id="comp-score">0</p>Computer</div>
+  </div>
+
+  <p id="msg">Play Your Move</p>
+
+  <!-- controls -->
+  <div class="controls">
+    <button id="reset-btn">Reset</button>
+    <button id="mode-btn">Best of 5 : OFF</button>
+    <p id="timer">⏳ 10</p>
+  </div>
+
+  <!-- BIG WIN POPUP -->
+  <div id="win-popup">YOU WIN!</div>
+
+  <!-- fireworks canvas -->
+  <canvas id="confetti"></canvas>
+
+  <script src="app.js"></script>
+</body>
+</html>
